@@ -3139,7 +3139,6 @@ estate_burghers_reliance_on_republics = {
 	is_valid = {
 		OR = {
 			tag = BYZ
-			has_estate_privilege = estate_burghers_reliance_on_republics
 		}
 		NOT = { has_country_flag = estate_burghers_reliance_on_republics_removed }
 	}
@@ -3221,7 +3220,6 @@ estate_burghers_exkousseiai_for_latins = {
 	is_valid = {
 		OR = {
 			tag = BYZ
-			has_estate_privilege = estate_burghers_exkousseiai_for_latins
 		}
 		NOT = { has_country_flag = estate_burghers_exkousseiai_for_latins_removed }
 	}

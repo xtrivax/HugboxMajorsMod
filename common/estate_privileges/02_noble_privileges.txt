@@ -3559,7 +3559,6 @@ estate_nobles_deteriorating_army = {
 	is_valid = {
 		OR = {
 			tag = BYZ
-			has_estate_privilege = estate_nobles_deteriorating_army
 		}
 		NOT = { has_country_flag = estate_nobles_deteriorating_army_removed }
 	}

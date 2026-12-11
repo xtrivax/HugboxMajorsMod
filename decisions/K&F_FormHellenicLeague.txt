@@ -101,6 +101,16 @@ country_decisions = {
 				}
 				swap_non_generic_missions = yes
 			}
+			if = {
+				limit = {
+					tag = BYZ 
+				}
+				# Revoke BYZ Retard Privileges
+				remove_estate_privilege = estate_church_union_of_the_churches
+				remove_estate_privilege = estate_nobles_deteriorating_army
+				remove_estate_privilege = estate_burghers_reliance_on_republics
+				remove_estate_privilege = estate_burghers_exkousseiai_for_latins
+			}
 			add_republican_tradition = 100
 			set_capital = 146
 			146 = {
